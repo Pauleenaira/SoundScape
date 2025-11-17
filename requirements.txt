@@ -1,0 +1,11 @@
+# requirements.txt
+streamlit
+numpy<2.0
+imageio-ffmpeg
+openai-whisper
+torch
+transformers
+sentence-transformers
+spotipy
+groq
+requests
